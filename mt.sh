@@ -6,6 +6,9 @@
 # alias for common commands
 alias mv='mv -i'
 alias diff='diff --color=auto'
+if [[ -n $ZSH_VERSION ]]; then
+    compdef _files diff
+fi
 
 # proxy
 default_proxy_host="127.0.0.1"
