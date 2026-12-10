@@ -262,11 +262,6 @@ function pasters-delete() {
     echo "" # add a newline for better readability
 }
 
-# SSH_AUTH_SOCK
-if [[ -S "$HOME/.bitwarden-ssh-agent.sock" ]]; then
-    export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"
-fi
-
 if [[ -n $TMUX ]]; then
     autoload -Uz add-zsh-hook
 
